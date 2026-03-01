@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahria University</title>
+    <style>
+        * {
+            margin: 0; padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('main_campus.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        .content-wrapper {
+            background-color: rgba(255, 255, 255, 0.85);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .header-section {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .header-section img {
+            width: 150px;
+            height: 150px;
+        }
+        
+        .header-section h1 {
+            color: blue;
+            margin: 10px 0;
+            font-size: 2.5em;
+        }
+        
+        .header-section h4 {
+            color: gray;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .nav-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px 0;
+            gap: 2px;
+        }
+        
+        .nav-link {
+            background-color: blue;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            text-align: center;
+            min-width: 120px;
+            border-radius: 4px;
+            margin: 2px;
+        }
+        
+        .nav-link:hover {
+            background-color: blue;
+        }
+        
+        .top-nav {
+            background-color: blue;
+        }
+        
+        .main-nav {
+            background-color: darkblue;
+        }
+        
+        .main-content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .main-content h2 {
+            color: darkblue;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .main-content p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: black;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: blue;
+            font-size: 0.9em;
+        }
+                   
+        .header-section h1 {
+            font-size: 2em;
+        }
+            
+        .header-section img {
+            width: 100px;
+            height: 100px;
+        }
+
+        @media (max-width: 600px) {
+            .nav-link {
+                min-width: 100px;
+                padding: 10px 5px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content-wrapper">
+        <header class="header-section">
+            <img src="bu_logo.png" alt="Bahria University Logo">
+            <h1>Bahria University</h1>
+            <h4>Discovering Knowledge</h4>
+            <div class="nav-bar">
+                <a href="https://cms.bahria.edu.pk/Logins/Student/" class="nav-link top-nav">Student</a>
+                <a href="https://cms.bahria.edu.pk/Logins/Alumni/" class="nav-link top-nav">Alumni</a>
+                <a href="https://bahria.edu.pk/page/PageTemplate1?pageContentId=2118&websiteId=1" class="nav-link top-nav">Sustainability</a>
+                <a href="https://bahria.edu.pk/home/QA" class="nav-link top-nav">Q&A</a>
+                <a href="https://bahria.edu.pk/page/PageTemplate4?pageContentId=3437&websiteId=1" class="nav-link top-nav">Careers</a>
+                <a href="https://bahria.edu.pk/page/DownloadsPage?websiteId=1&downloadContentId=1" class="nav-link top-nav">Downloads</a>
+                <a href="https://bahria.edu.pk/page/PageTemplate4?pageContentId=3437&websiteId=1" class="nav-link top-nav">Mail</a>
+            </div>
+            <div class="nav-bar">
+                <a href="#" class="nav-link main-nav">About</a>
+                <a href="#" class="nav-link main-nav">Academics</a>
+                <a href="#" class="nav-link main-nav">Admissions</a>
+                <a href="#" class="nav-link main-nav">Research</a>
+                <a href="#" class="nav-link main-nav">International</a>
+                <a href="#" class="nav-link main-nav">Campus</a>
+            </div>
+        </header>
+        <main class="main-content">
+            <h2>Welcome to Bahria University</h2>
+            <p>Bahria University is one of Pakistan's leading institutions of higher education, offering a wide range of undergraduate and postgraduate programs.</p>
+            <p>Our university is committed to providing quality education, fostering research, and preparing students to become leaders in their respective fields.</p>
+            <p>With campuses across Pakistan and a reputation for excellence, Bahria University continues to be a preferred choice for students seeking quality education.</p>
+        </main>
+        <footer class="footer">
+            <p> 2024 Bahria University | University Website Clone</p>
+        </footer>
+    </div>
+</body>
+</html>
